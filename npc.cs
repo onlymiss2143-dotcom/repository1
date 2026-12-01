@@ -12,5 +12,8 @@ public class npc : MonoBehaviour
     void Update()
     {
         health = health + level;
+        Vector3 newPosition = transform.position;
+        newPosition.z += speed * Time.deltaTime;
+        transform.position = newPosition;
     }
 }
